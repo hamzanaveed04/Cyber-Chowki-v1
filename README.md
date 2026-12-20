@@ -46,13 +46,13 @@ In **Users & Groups** add the PC; the Console shows ONE short command to type on
 Expected SHA-256 of `cyberchowki_1.0_amd64.deb` (from the Releases page):
 
 
-"c73f2cee25bc049239fb2435e9ae2b39fc470788c9e42e512229a374bf4faf05"
+```c73f2cee25bc049239fb2435e9ae2b39fc470788c9e42e512229a374bf4faf05```
 
 
 In the folder where you saved the file, run:
 
 
-echo "c73f2cee25bc049239fb2435e9ae2b39fc470788c9e42e512229a374bf4faf05  cyberchowki_1.0_amd64.deb" | sha256sum -c
+echo ```c73f2cee25bc049239fb2435e9ae2b39fc470788c9e42e512229a374bf4faf05  cyberchowki_1.0_amd64.deb``` | sha256sum -c
 
 
 It should print `cyberchowki_1.0_amd64.deb: OK`.
